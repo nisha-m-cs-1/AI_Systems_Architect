@@ -1,0 +1,15 @@
+name=input("Enter your name:\n")
+age=int(input(f"Enter your current age, {name} :\n"))
+pass_out=int(input(f"Eneter your graduation year, {name} :\n"))
+percent=float(input(f"Enter your CGPA, {name} :\n"))
+a= int(pass_out)-2026
+b=int(age)+int(a)
+percentage=float(percent)*10
+last=round(percentage,2)
+print("----------------------------------------------------------------\n")
+print("Name:",name)
+print("Current Age:",age)
+print("Graduation Year:",pass_out)
+print("Age during Graduation:",b)
+print("Your CGPA:",percent)
+print("Your Percentage:",last)
